@@ -1,5 +1,7 @@
 // SPDX-License-Identifier: MIT
 
+//! AoC: Day 1.
+
 use std::collections::HashMap;
 use std::io::BufRead as _;
 
