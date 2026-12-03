@@ -37,7 +37,7 @@ fn part2(data: &T) -> i64 {
 }
 
 fn main() {
-    let fname = std::env::args().skip(1).next().unwrap_or(String::from("01.in"));
+    let fname = std::env::args().nth(1).unwrap_or_else(|| String::from("01.in"));
     let rec = load(std::fs::File::open(fname).unwrap());
 
     println!("Part 1: {}", part1(&rec));
