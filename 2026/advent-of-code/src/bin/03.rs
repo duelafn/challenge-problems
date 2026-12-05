@@ -2,7 +2,6 @@
 
 //! AoC: Day 3.
 
-// use std::collections::HashMap;
 use std::io::BufRead as _;
 
 type T = Vec<Vec<bool>>;
