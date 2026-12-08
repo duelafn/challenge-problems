@@ -12,6 +12,9 @@ path = "src/lib.rs"
 codegen-units = 1
 lto = true
 
+[dependencies]
+nalgebra                 = { version = "0.34.0", default-features = false, features = ["std"] }
+
 [lints.rust]
 ambiguous_negative_literals = "warn"
 deprecated_safe_2024 = "warn"
