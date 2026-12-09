@@ -2,7 +2,14 @@
 
 //! AoC: Day 6.
 
-#![expect(clippy::arithmetic_side_effects, clippy::indexing_slicing, clippy::panic, reason="too lazy")]
+#![expect(
+    clippy::arithmetic_side_effects,
+    clippy::cast_possible_truncation,
+    clippy::cast_precision_loss,
+    clippy::indexing_slicing,
+    clippy::panic,
+    reason="too lazy"
+)]
 
 use std::collections::{HashMap, HashSet};
 use std::io::BufRead as _;
@@ -118,6 +125,7 @@ fn part2(data: &[Vec<usize>], id: usize) -> (i64, i64) {
     return (rv.x.round() as i64, rv.y.round() as i64);
 }
 
+#[expect(clippy::use_debug, reason="too lazy")]
 fn main() {
     let fname = std::env::args().nth(1).unwrap_or_else(|| String::from("06.in"));
     let rec = load(std::fs::File::open(fname).unwrap());
